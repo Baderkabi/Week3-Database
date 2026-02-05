@@ -1,0 +1,113 @@
+# Database Practice Project (PostgreSQL & MongoDB)
+
+This project is a hands-on practice for working with **relational (PostgreSQL)** and **NoSQL (MongoDB)** databases, including:
+- Database setup
+- CRUD operations
+- Terminal & GUI usage
+- Python integration
+
+The goal is to understand the differences between SQL and NoSQL databases through real implementation, not just theory.
+
+---
+
+## 🚀 Technologies Used
+- Python 3
+- PostgreSQL 18
+- MongoDB 8.2
+- psycopg2 (PostgreSQL with Python)
+- pymongo (MongoDB with Python)
+- DBeaver (PostgreSQL GUI)
+- MongoDB Compass (MongoDB GUI)
+- Git & GitHub
+
+---
+
+## 📂 Project Structure
+database/
+├── db_connection.py # MongoDB connection logic
+├── employee_service.py # CRUD operations for employees
+├── main.py # Application entry point
+├── requirements.txt # Python dependencies
+└── README.md
+
+
+---
+
+## 🐘 PostgreSQL Overview
+- Created databases and tables using SQL
+- Practiced CRUD operations via:
+  - Terminal (`psql`)
+  - DBeaver (GUI)
+  - Python using `psycopg2`
+- Managed environment variables for secure credentials
+- Verified data consistency across all interfaces
+
+---
+
+## 🍃 MongoDB Overview
+- Installed and configured MongoDB Server
+- Connected using:
+  - `mongosh` (Git Bash)
+  - MongoDB Compass (GUI)
+- Created databases and collections dynamically
+- Performed CRUD operations using:
+  - MongoDB Shell
+  - MongoDB Compass
+  - Python using `pymongo`
+
+### Example MongoDB Document:
+```json
+{
+  "_id": ObjectId("..."),
+  "name": "Bader",
+  "salary": 15000,
+  "skills": ["Python", "SQL", "MongoDB"]
+}
+🧪 CRUD Operations (MongoDB + Python)
+Create
+add_employee("Bader", 15000, ["Python", "MongoDB", "SQL"])
+Read
+get_employees()
+Update
+update_salary("Bader", 17000)
+Delete
+delete_employee("Bader")
+⚙️ Setup Instructions
+1. Clone the repository
+git clone https://github.com/your-username/your-repo-name.git
+cd your-repo-name
+2. Create virtual environment
+python -m venv .venv
+source .venv/bin/activate   # Linux / Git Bash
+.venv\Scripts\activate      # Windows
+3. Install dependencies
+pip install -r requirements.txt
+4. Run the project
+python main.py
+🧠 Key Learnings
+Difference between SQL (schema-based) and NoSQL (document-based)
+
+How to manage databases via Terminal, GUI, and Python
+
+When to use PostgreSQL vs MongoDB
+
+Practical debugging of environment and PATH issues
+
+Writing clean, reusable database service layers
+
+📌 Notes
+MongoDB access control is disabled (local development only)
+
+This project is for learning and experimentation purposes
+
+📈 Next Steps
+Advanced MongoDB queries and aggregations
+
+Indexing and performance optimization
+
+Schema validation in MongoDB
+
+Building a small backend API using FastAPI or Flask
+
+👤 Author
+Bader Aljubayri
