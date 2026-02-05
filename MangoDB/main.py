@@ -12,16 +12,4 @@ emp_id = add_employee(
     skills=[]
 )
 print("Inserted ID:", emp_id)
-#
-# # READ
-# employees = get_employees()
-# for emp in employees:
-#     print(emp)
-#
-# # UPDATE
-# updated = update_salary("Bader", 17000)
-# print("Updated:", updated)
-#
-# # DELETE
-# deleted = delete_employee("Bader")
-# print("Deleted:", deleted)
+
